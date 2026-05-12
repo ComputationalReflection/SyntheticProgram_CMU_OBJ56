@@ -1,0 +1,12 @@
+CMU-OBJ56;GetteredMutableRef.java;7;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.PublicNonFinalField finalMutableRef
+CMU-OBJ56;BadWrapperGetteredMutableRef.java;7;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.PublicNonFinalField finalMutableRef
+CMU-OBJ56;ExposedNonPublicArrayField.java;5;FIELD_DEC;FIELD int[] array
+CMU-OBJ56;ExposedMutableFieldAcross3Types.java;7;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.PublicFinalMutableRef getteredMutableRef
+CMU-OBJ56;ExposedMutableFieldAvailableWrapper.java;5;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.ExposedNonPublicArrayField mutableAttr
+CMU-OBJ56;ExposedMutableFieldNoWrapper.java;7;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.PublicFinalArrayField mutableAttr
+CMU-OBJ56;ExposedSetterableField.java;6;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.SetterableMutableType setterableMutableField
+CMU-OBJ56;ExposedSetterableFieldAcross2Types.java;6;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.ExposedSetterableField setterableMutableField
+CMU-OBJ56;ArrayGetter.java;5;FIELD_DEC;FIELD java.lang.Object[][] matrix
+CMU-OBJ56;ExposedArrayGetterThreeTypes.java;7;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.PublicFinalFieldExposingArray publicFinalFieldExposingArray
+CMU-OBJ56;ExposedArrayMutatorField.java;7;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.not_in_result.ArrayMutated a
+CMU-OBJ56;ExposedModifiableFieldAcrossGetters.java;5;FIELD_DEC;FIELD es.uniovi.reflection.obj56.noncompliant.GetteredMutableRef firstGetteredField
